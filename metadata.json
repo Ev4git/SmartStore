@@ -1,0 +1,6 @@
+{
+  "name": "Smart Inventory Prototype",
+  "description": "Smart Inventory + E-Commerce Management System with role-based access, real-time stock sync, and customer storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
